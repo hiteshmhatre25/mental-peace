@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wallpaper"
+    tools:context=".ph4Activity">
+
+    <TextView
+        android:id="@+id/textView27"
+        android:layout_width="254dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="24dp"
+        android:text="Physical Health"
+        android:textColor="@color/black"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView33"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="Get enough sleep"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.411"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView27" />
+
+    <TextView
+        android:id="@+id/textView36"
+        android:layout_width="379dp"
+        android:layout_height="403dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="100dp"
+        android:text="Brain activity fluctuates during sleep, increasing and decreasing during different sleep stages that make up the sleep cycle. In NREM (non-rapid eye movement) sleep, overall brain activity slows, but there are quick bursts of energy. In REM sleep, brain activity picks up rapidly, which is why this stage is associated with more intense dreaming.  Each stage plays a role in brain health, allowing activity in different parts of the brain to ramp up or down and enabling better thinking, learning, and memory. Research has also uncovered that brain activity during sleep has profound effects on emotional and mental health."
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView33"
+        app:layout_constraintVertical_bias="1.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

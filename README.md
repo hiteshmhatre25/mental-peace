@@ -27,7 +27,9 @@ An educational native Android application featuring wellness activities, meditat
 
 This is an educational project, not a clinical service. The legacy API integration and local authentication require modernization before production use. Do not enter real account passwords or sensitive personal information into this prototype.
 
-Planned improvements: secure authentication and data handling, removal of tracked build artifacts, updated API integration, tests, and distribution of app builds via releases.
+Planned improvements: secure authentication and data handling, updated API integration, tests, and distribution of app builds via releases.
+
+Generated debug/release APKs and local IDE configuration are excluded from the current source tree. Build an APK locally using Android Studio.
 
 ## Author
 
